@@ -1,0 +1,95 @@
+{
+  "threshold": 0.35,
+  "numeric_features": [
+    "lead_time",
+    "stays_in_weekend_nights",
+    "stays_in_week_nights",
+    "adults",
+    "children",
+    "babies",
+    "is_repeated_guest",
+    "previous_cancellations",
+    "previous_bookings_not_canceled",
+    "days_in_waiting_list",
+    "adr",
+    "total_of_special_requests",
+    "total_nights",
+    "total_guests",
+    "has_kids",
+    "booking_value",
+    "arrival_month_num",
+    "has_agent",
+    "has_company"
+  ],
+  "categorical_features": [
+    "hotel",
+    "meal",
+    "market_segment",
+    "distribution_channel",
+    "reserved_room_type",
+    "deposit_type",
+    "customer_type"
+  ],
+  "categories": {
+    "hotel": [
+      "City Hotel",
+      "Resort Hotel"
+    ],
+    "meal": [
+      "BB",
+      "FB",
+      "HB",
+      "SC"
+    ],
+    "market_segment": [
+      "Aviation",
+      "Complementary",
+      "Corporate",
+      "Direct",
+      "Groups",
+      "Offline TA/TO",
+      "Online TA",
+      "Undefined"
+    ],
+    "distribution_channel": [
+      "Corporate",
+      "Direct",
+      "GDS",
+      "TA/TO",
+      "Undefined"
+    ],
+    "reserved_room_type": [
+      "A",
+      "B",
+      "C",
+      "D",
+      "E",
+      "F",
+      "G",
+      "H",
+      "L"
+    ],
+    "deposit_type": [
+      "No Deposit",
+      "Non Refund",
+      "Refundable"
+    ],
+    "customer_type": [
+      "Contract",
+      "Group",
+      "Transient",
+      "Transient-Party"
+    ]
+  },
+  "assumptions": {
+    "contact_cost_eur": 2.0,
+    "save_rate": 0.3,
+    "annoy_rate": 0.05
+  },
+  "test_roc_auc": 0.821,
+  "test_recall": 0.854,
+  "test_precision": 0.441,
+  "sklearn_version": "1.6.1",
+  "pandas_version": "2.3.3",
+  "numpy_version": "2.1.3"
+}
