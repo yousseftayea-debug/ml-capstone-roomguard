@@ -4,7 +4,7 @@ RoomGuard helps hotel reservations and revenue teams protect revenue from cancel
 
 **Student:** Youssef Taya · ML Capstone "From Data to Business" · DotPy Academy · December 2026
 
-**App:** [add the Streamlit Cloud link or the demo video link]
+**App:** https://roomguard-egypt.streamlit.app (live, try a booking or upload `data/sample_bookings.csv`)
 
 ## The problem
 
